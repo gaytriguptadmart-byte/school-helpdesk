@@ -1,0 +1,85 @@
+
+
+ <!DOCTYPE html>
+<html>
+<head>
+  <title>School Help Desk - AppWeb Architects</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background-color: #f2f2f2;
+      text-align: center;
+    }
+
+    .box {
+      background: white;
+      padding: 20px;
+      margin: 20px auto;
+      width: 80%;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .page {
+      display: none;
+    }
+  </style>
+
+  <script>
+    function openPage(pageName) {
+      document.getElementById("home").style.display = "none";
+      document.getElementById("homework").style.display = "none";
+      document.getElementById("notice").style.display = "none";
+      document.getElementById("exam").style.display = "none";
+
+      document.getElementById(pageName).style.display = "block";
+    }
+  </script>
+</head>
+
+<body onload="openPage('home')">
+
+  <h1>🏫 School Help Desk</h1>
+  <h3>Designed by AppWeb Architects</h3>
+
+  <!-- HOME PAGE -->
+  <div id="home" class="box page">
+    <h2>Home</h2>
+    <button onclick="openPage('homework')">📚 Homework</button>
+    <button onclick="openPage('notice')">📢 Notice</button>
+    <button onclick="openPage('exam')">📝 Exam</button>
+  </div>
+
+  <!-- HOMEWORK PAGE -->
+  <div id="homework" class="box page">
+    <h2>📚 Homework</h2>
+    <p>Maths: Page 12 Q1–5</p>
+    <p>English: Paragraph Writing</p>
+    <button onclick="openPage('home')">⬅ Back</button>
+  </div>
+
+  <!-- NOTICE PAGE -->
+  <div id="notice" class="box page">
+    <h2>📢 Notice Board</h2>
+    <p>Holiday on Monday</p>
+    <p>Sports Day on Friday</p>
+    <button onclick="openPage('home')">⬅ Back</button>
+  </div>
+
+  <!-- EXAM PAGE -->
+  <div id="exam" class="box page">
+    <h2>📝 Exam Schedule</h2>
+    <p>Maths – 12 Feb</p>
+    <p>English – 14 Feb</p>
+    <button onclick="openPage('home')">⬅ Back</button>
+  </div>
+
+</body>
+</html>
